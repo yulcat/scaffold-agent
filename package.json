@@ -1,0 +1,32 @@
+{
+  "name": "scaffold-agent",
+  "version": "1.0.0",
+  "description": "Bootstrap AI agent workspace files (AGENTS.md, MEMORY.md, SOUL.md, HEARTBEAT.md) for any project",
+  "main": "src/index.js",
+  "bin": {
+    "scaffold-agent": "./bin/scaffold-agent.js"
+  },
+  "scripts": {
+    "start": "node bin/scaffold-agent.js",
+    "test": "node test/basic.js"
+  },
+  "keywords": [
+    "ai-agent",
+    "agents-md",
+    "claude-code",
+    "codex",
+    "cursor",
+    "scaffold",
+    "workspace",
+    "AGENTS.md"
+  ],
+  "author": "yulcat",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "enquirer": "^2.4.1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
